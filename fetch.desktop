@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Fetch
+Comment=Private media retrieval utility
+Exec=/usr/bin/python3 /home/director_novis/Fetch/fetch.py
+Path=/home/director_novis/Fetch
+Icon=/home/director_novis/Fetch/assets/fetch-icon.png
+Terminal=false
+Categories=AudioVideo;Utility;
+StartupNotify=true

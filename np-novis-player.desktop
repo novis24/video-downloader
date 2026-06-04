@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Name=NP — Novis Player
+Comment=Personal 1080p video downloader
+Exec=python3 /home/director_novis/NovisPlayer/novis_player.py
+Path=/home/director_novis/NovisPlayer
+Terminal=false
+Type=Application
+Categories=AudioVideo;Utility;
+Icon=multimedia-video-player
+StartupNotify=true
